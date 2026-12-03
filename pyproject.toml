@@ -1,5 +1,9 @@
 [project]
+<<<<<<< HEAD
 name = "text-to-sql-chatbot"
+=======
+name = "csv-to-sql"
+>>>>>>> query-on-sql-data
 version = "0.1.0"
 description = "Add your description here"
 readme = "README.md"
@@ -8,6 +12,7 @@ authors = [
 ]
 requires-python = ">=3.11"
 dependencies = [
+<<<<<<< HEAD
     "fastapi>=0.165.0",
     "langchain>=1.5.2",
     "langchain-community>=0.4.2",
@@ -22,6 +27,22 @@ dependencies = [
 
 [project.scripts]
 text-to-sql-chatbot = "text_to_sql_chatbot:main"
+=======
+    "duckdb>=2.0.1",
+    "langchain>=1.5.2",
+    "langchain-core>=1.8.5",
+    "langchain-google-genai>=4.5.4",
+    "ollama>=0.6.4",
+    "pandas>=3.1.2",
+    "python-dotenv>=1.2.4",
+    "sqlalchemy>=2.1.9",
+    "sqlglot>=30.37.0",
+    "streamlit>=1.68.0",
+]
+
+[project.scripts]
+csv-to-sql = "csv_to_sql:main"
+>>>>>>> query-on-sql-data
 
 [build-system]
 requires = ["uv_build>=0.13.4,<0.14.0"]
