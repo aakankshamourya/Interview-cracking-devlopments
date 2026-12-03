@@ -1,0 +1,28 @@
+[project]
+name = "text-to-sql-chatbot"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "aakanksha mourya", email = "aakankshamourya2734@gmail.com" }
+]
+requires-python = ">=3.11"
+dependencies = [
+    "fastapi>=0.165.0",
+    "langchain>=1.5.2",
+    "langchain-community>=0.4.2",
+    "langchain-core>=1.8.5",
+    "langchain-ollama>=1.2.0",
+    "pandas>=3.1.2",
+    "sqlalchemy>=2.1.9",
+    "sqlglot>=30.36.0",
+    "streamlit>=1.68.0",
+    "uvicorn>=0.55.0",
+]
+
+[project.scripts]
+text-to-sql-chatbot = "text_to_sql_chatbot:main"
+
+[build-system]
+requires = ["uv_build>=0.13.4,<0.14.0"]
+build-backend = "uv_build"
